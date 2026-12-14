@@ -1,8 +1,7 @@
 # Ghostly
+<img src="./assets/text-logo.png" alt="Ghostly UI" width="900">
 
 Ghostly connects your Android phone and Desktop, bringing clipboard sharing, file transfers, notification syncing, and more into a clean user interface.
-
-<img src="./assets/text-logo.png" alt="Ghostly UI" width="900">
 
 ## Features
 
