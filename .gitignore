@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.turbo/
+.env
+.env.*
+!.env.example
+target/
+apps/desktop/src-tauri/gen/
+apps/android/android/app/build/
+.DS_Store
+
+# local-only fonts (licensing): see packages/ui/fonts/README.md
+packages/ui/fonts-local/
+
+plan.md
+
+ui-refs/
+ui-demos/
+fonts-raw/
