@@ -1,2 +1,8 @@
 @import "tailwindcss";
+@import "./fonts.css";
 @source "../";
+
+@theme {
+  --font-departure: "Departure", monospace;
+  --font-jakarta: "Plus Jakarta Sans", sans-serif;
+}
