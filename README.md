@@ -6,7 +6,11 @@ Ghostly connects your Android phone and Desktop, bringing clipboard sharing, fil
 
 The following image is an UI mockup, showing the user interface of Ghostly.
 
-![](./assets/ui-mockup.png)
+### Dark theme
+![](./assets/ui-mockup-dark.png)
+
+### Light theme
+![](./assets/ui-mockup-light.png)
 
 ## License
 
