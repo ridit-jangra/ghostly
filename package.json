@@ -22,5 +22,8 @@
   "type": "module",
   "peerDependencies": {
     "typescript": "^7"
+  },
+  "dependencies": {
+    "react": "^19.3.1"
   }
 }

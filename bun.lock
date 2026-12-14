@@ -4,6 +4,9 @@
   "workspaces": {
     "": {
       "name": "ghostly",
+      "dependencies": {
+        "react": "^19.3.1",
+      },
       "devDependencies": {
         "@types/bun": "latest",
         "turbo": "^2.11.14",
@@ -44,6 +47,7 @@
         "cn": "^0.5.2",
         "lucide-react": "^1.91.0",
         "radix-ui": "^1.8.4",
+        "react": "^19.3.1",
         "tailwind-merge": "^3.7.3",
       },
       "devDependencies": {
