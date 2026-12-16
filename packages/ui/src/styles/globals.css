@@ -1,8 +1,167 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 @import "./fonts.css";
 @source "../";
 
-@theme {
-  --font-departure: "Departure", monospace;
-  --font-jakarta: "Plus Jakarta Sans", sans-serif;
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-departure: "Departure", monospace;
+    --font-jakarta-sans: "Plus Jakarta Sans", sans-serif;
+    --font-mono: monospace;
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-destructive: var(--destructive);
+    --color-destructive-foreground: var(--destructive-foreground);
+    --color-border: var(--border);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+    --color-chart-1: var(--chart-1);
+    --color-chart-2: var(--chart-2);
+    --color-chart-3: var(--chart-3);
+    --color-chart-4: var(--chart-4);
+    --color-chart-5: var(--chart-5);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+    --color-sidebar: var(--sidebar);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  color-scheme: dark;
+
+  --radius: 0.625rem;
+
+  --background: #bd240c;
+  --foreground: #daceb6;
+
+  --card: #211f21;
+  --card-foreground: #daceb6;
+
+  --popover: #daceb6;
+  --popover-foreground: #151315;
+
+  --primary: #bd240c;
+  --primary-foreground: #daceb6;
+
+  --secondary: #211f21;
+  --secondary-foreground: #daceb6;
+
+  --muted: #211f21;
+  --muted-foreground: #a99f8d;
+
+  --accent: #151315;
+  --accent-foreground: #daceb6;
+
+  --destructive: #bd240c;
+
+  --border: #393437;
+  --input: #393437;
+  --ring: #bd240c;
+
+  --chart-1: #bd240c;
+  --chart-2: #daceb6;
+  --chart-3: #b49ae8;
+  --chart-4: #d6a59a;
+  --chart-5: #8e594d;
+
+  --sidebar: #151315;
+  --sidebar-foreground: #daceb6;
+  --sidebar-primary: #bd240c;
+  --sidebar-primary-foreground: #daceb6;
+  --sidebar-accent: #211f21;
+  --sidebar-accent-foreground: #daceb6;
+  --sidebar-border: #393437;
+  --sidebar-ring: #bd240c;
+}
+
+body.ivory {
+  color-scheme: light;
+
+  --background: #f1ede5;
+  --foreground: #151315;
+
+  --card: #e5ded2;
+  --card-foreground: #151315;
+
+  --popover: #f1ede5;
+  --popover-foreground: #151315;
+
+  --primary: #e04425;
+  --primary-foreground: #f1ede5;
+
+  --secondary: #e5ded2;
+  --secondary-foreground: #151315;
+
+  --muted: #e5ded2;
+  --muted-foreground: #756e65;
+
+  --accent: #e04425;
+  --accent-foreground: #f1ede5;
+
+  --destructive: #bd240c;
+
+  --border: #d2c9bb;
+  --input: #d2c9bb;
+  --ring: #e04425;
+
+  --chart-1: #e04425;
+  --chart-2: #151315;
+  --chart-3: #b49ae8;
+  --chart-4: #bd240c;
+  --chart-5: #8e594d;
+
+  --sidebar: #f1ede5;
+  --sidebar-foreground: #151315;
+  --sidebar-primary: #e04425;
+  --sidebar-primary-foreground: #f1ede5;
+  --sidebar-accent: #e5ded2;
+  --sidebar-accent-foreground: #151315;
+  --sidebar-border: #d2c9bb;
+  --sidebar-ring: #e04425;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+body {
+    margin: 0;
+    max-height: 100vh;
+    overflow: hidden;
+    display: flex;
+
+    background: var(--background);
+    color: var(--foreground);
+
+    font-family: "Departure", monospace;
 }

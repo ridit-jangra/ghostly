@@ -12,7 +12,10 @@
   "app": {
     "windows": [
       {
-        "title": "ghostly",
+        "title": "Ghostly",
+        "label": "ghostly",
+        "decorations": false,
+        "maximized": true,
         "width": 800,
         "height": 600
       }
