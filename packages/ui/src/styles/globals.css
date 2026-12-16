@@ -9,6 +9,9 @@
 @theme inline {
     --font-departure: "Departure", monospace;
     --font-jakarta-sans: "Plus Jakarta Sans", sans-serif;
+    --font-inter: "Inter", sans-serif;
+    --font-poppins: "Poppins", sans-serif;
+    --font-jetbrains-mono: "Jetbrains Mono", monospace;
     --font-mono: monospace;
     --color-background: var(--background);
     --color-foreground: var(--foreground);

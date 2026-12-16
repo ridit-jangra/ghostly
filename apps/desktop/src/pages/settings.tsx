@@ -1,3 +1,5 @@
+import { Empty } from "../components/empty";
+
 export function Settings() {
-  return <div></div>
+  return <Empty />
 }
