@@ -1,5 +1,5 @@
-import { Empty } from "../components/empty";
+import { NotConnected } from "../components/not-connected";
 
 export function Files() {
-  return <Empty />
+  return <NotConnected />
 }

@@ -11,7 +11,7 @@ export function Titlebar() {
         data-tauri-drag-region
         className="h-8 flex items-center px-4 bg-accent rounded-full"
       >
-        <span className="font-inter font-medium">Ghostly</span>
+        <span className="font-sans">Ghostly</span>
       </div>
 
       <div

@@ -23,6 +23,7 @@
     --color-primary-foreground: var(--primary-foreground);
     --color-secondary: var(--secondary);
     --color-secondary-foreground: var(--secondary-foreground);
+    --color-ghost: var(--ghost);
     --color-muted: var(--muted);
     --color-muted-foreground: var(--muted-foreground);
     --color-accent: var(--accent);
@@ -91,6 +92,8 @@
   --chart-3: #b49ae8;
   --chart-4: #d6a59a;
   --chart-5: #8e594d;
+
+  --ghost: #B49AE8;
 
   --sidebar: #151315;
   --sidebar-foreground: #daceb6;
